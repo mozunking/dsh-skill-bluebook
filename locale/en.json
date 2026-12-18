@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Antao Bluebook - printable review-book skill",
+    "description": "Registers one Agent Skill, antao-bluebook: given a school stage, grade, textbook edition and subject, the agent plans and typesets two printable A4 books (subject knowledge + question-type methods). The bundle carries the whole v4.3 payload: SKILL.md spec, 20 references, 16 Python layout scripts, 7 subject data packs, 6 worked examples and 13 finished sample books as PDF, about 24 MB. The plugin reads SKILL.md from inside its own package only: no network calls, no writes outside the package.",
+    "detail": "docs/DETAIL.md"
+  }
+}

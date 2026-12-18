@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "安韬蓝宝书 · 复习册生成技能",
+    "description": "注册一个智能体技能 antao-bluebook：给学段、年级、教材版本和科目，智能体按「章系统骨架 → 知识点/内核题型 → 小类模型卡」排两本可打印 A4 册子（系统知识册＋题型方法册），默认双面。随包 v4.3 全量：SKILL.md 规范、20 份 references、16 个 Python 排版脚本、7 个学科 data 包、6 份 examples、13 份成品样例 PDF，约 24 MB。插件运行期只读包内 SKILL.md：不联网、不写包外文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

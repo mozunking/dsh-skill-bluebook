@@ -1,0 +1,28 @@
+{
+  "index": {
+    "title": { "en": "Antao Bluebook DSH bundle", "zh": "安韬蓝宝书 · DSH 技能插件" },
+    "description": { "en": "Skill bundles published from this repository, installable from DeepSeek Harness > Plugins > Discover.", "zh": "本仓库发布的 DSH 技能插件，可在「插件 → 发现」里添加本仓库地址后安装。" },
+    "metadata": {
+      "categories": {
+        "agent-skills": { "title": { "en": "Agent skills", "zh": "智能体技能" } }
+      },
+      "labels": {
+        "no-network": { "title": { "en": "Plugin makes no network calls", "zh": "插件运行期不联网" } },
+        "offline-first": { "title": { "en": "Works offline", "zh": "离线可用" } },
+        "print-samples": { "title": { "en": "Ships printable sample PDFs", "zh": "内含可打印样例 PDF" } },
+        "real-names-in-samples": { "title": { "en": "Samples carry the author real family name", "zh": "样例含作者真实姓名（已授权随包）" } },
+        "external-toolchain": { "title": { "en": "Rendering needs Python, WeasyPrint and poppler", "zh": "真正出 PDF 需 Python＋WeasyPrint＋poppler" } }
+      },
+      "sortKeys": { "popularity": { "title": { "en": "Popularity", "zh": "热度" }, "order": "desc" } }
+    }
+  },
+  "plugin": {
+    "description": {
+      "en": "Adds one Agent Skill, antao-bluebook (安韬蓝宝书 v4.3). Give it a school stage, grade, textbook edition and subject and it plans then types two printable A4 booklets: a subject-knowledge book and a question-type method book, double-sided by default. The package carries the full v4.3 payload: SKILL.md spec, 20 references, 16 Python layout scripts, 7 subject data packs, 6 worked examples and 13 finished sample books as PDF (~24 MB). The plugin itself only reads SKILL.md from inside the package: no network, no writes outside the package.",
+      "zh": "注册一个智能体技能 antao-bluebook（安韬蓝宝书 v4.3）。给学段/年级、教材版本和科目，它按「章系统骨架 → 知识点/内核题型 → 小类模型卡」排两本可打印 A4 册子：系统知识册＋题型方法册，默认双面排版。随包含 v4.3 全量：SKILL.md 规范、20 份 references、16 个 Python 排版脚本、7 个学科 data 包、6 份 examples 与 13 份成品样例 PDF（约 24 MB）。插件运行期只读包内 SKILL.md：不联网、不写包外文件。"
+    },
+    "category": "agent-skills",
+    "labels": ["no-network", "offline-first", "print-samples", "real-names-in-samples", "external-toolchain"],
+    "sortKeys": { "popularity": 100 }
+  }
+}

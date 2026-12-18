@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Antao Blue Book — social preview</title>
+<style>
+  @page { size: 1280px 640px; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Zen Hei", sans-serif; }
+  .og { position: relative; width: 1280px; height: 640px; overflow: hidden; background: linear-gradient(145deg, #dcf4ff 0%, #eefaff 44%, #ffffff 100%); color: #0f172a; }
+  .glow { position: absolute; right: -150px; top: -210px; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(56,189,248,.36), rgba(56,189,248,0) 68%); }
+  .ring { position: absolute; left: -150px; bottom: -250px; width: 520px; height: 520px; border-radius: 50%; border: 3px solid rgba(14,165,233,.12); }
+  .left { position: absolute; left: 64px; top: 96px; width: 430px; }
+  .eyebrow { font-size: 13px; letter-spacing: 1.7px; color: #0284c7; font-weight: 700; }
+  h1 { font-family: "Noto Serif CJK SC", "Source Han Serif SC", serif; font-size: 62px; line-height: 1.05; letter-spacing: 1px; margin: 10px 0 16px; font-weight: 700; color: #0f172a; }
+  .tagline { font-size: 27px; line-height: 1.35; font-weight: 700; margin: 0; }
+  .tagline .blue { color: #0284c7; }
+  .stats { margin-top: 28px; font-size: 20px; font-weight: 700; color: #0369a1; letter-spacing: .4px; }
+  .stats small { display: block; margin-top: 8px; font-size: 13px; font-weight: 400; color: #64748b; letter-spacing: .3px; }
+  .foot { position: absolute; left: 64px; bottom: 56px; font-size: 13px; color: #64748b; letter-spacing: .8px; }
+  .pages { position: absolute; right: 48px; top: 84px; width: 682px; height: 473px; }
+  .pages img { position: absolute; width: 330px; top: 0; border: 1px solid #cbd5e1; border-radius: 5px; box-shadow: 0 10px 26px rgba(15,23,42,.18); }
+  .pages .p1 { left: 0; }
+  .pages .p2 { left: 350px; }
+</style>
+</head>
+<body>
+  <div class="og">
+    <div class="glow"></div>
+    <div class="ring"></div>
+    <div class="left">
+      <div class="eyebrow">AI STUDY-BOOK SKILL · ANTAO BLUE BOOK</div>
+      <h1>安韬蓝宝书</h1>
+      <p class="tagline">把该会的，<br><span class="blue">变成能自查的卡片。</span></p>
+      <div class="stats">7 科 · 14 本 · 384 页<small>系统知识册 + 题型方法册 ｜ A4 双面可打印</small></div>
+    </div>
+    <div class="pages">
+      <img class="p1" src="preview-1.png" alt="">
+      <img class="p2" src="preview-2.png" alt="">
+    </div>
+    <div class="foot">ANTAO BLUE BOOK · v4.3 · 2026.12</div>
+  </div>
+</body>
+</html>
