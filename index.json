@@ -102,11 +102,11 @@
       "versions": [
         {
           "version": "4.3.0",
-          "publishTimestamp": 1797414118,
+          "publishTimestamp": 1797587220,
           "source": {
             "type": "git",
             "url": "https://github.com/mozunking/dsh-skill-bluebook",
-            "commit": "4ed98b3c0d1e5557dd9a482028577b1bd7d5c4d9"
+            "commit": "9237ec77672a8bf9fe05f7423e5f49e744065cc1"
           },
           "engines": {
             "dsh": "^0.3.0-rc.2"
