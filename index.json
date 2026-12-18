@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Antao Bluebook DSH bundle",
+    "zh": "安韬蓝宝书 · DSH 技能插件"
+  },
+  "description": {
+    "en": "Skill bundles published from this repository, installable from DeepSeek Harness > Plugins > Discover.",
+    "zh": "本仓库发布的 DSH 技能插件，可在「插件 → 发现」里添加本仓库地址后安装。"
+  },
+  "metadata": {
+    "categories": {
+      "agent-skills": {
+        "title": {
+          "en": "Agent skills",
+          "zh": "智能体技能"
+        }
+      }
+    },
+    "labels": {
+      "no-network": {
+        "title": {
+          "en": "Plugin makes no network calls",
+          "zh": "插件运行期不联网"
+        }
+      },
+      "offline-first": {
+        "title": {
+          "en": "Works offline",
+          "zh": "离线可用"
+        }
+      },
+      "print-samples": {
+        "title": {
+          "en": "Ships printable sample PDFs",
+          "zh": "内含可打印样例 PDF"
+        }
+      },
+      "real-names-in-samples": {
+        "title": {
+          "en": "Samples carry the author real family name",
+          "zh": "样例含作者真实姓名（已授权随包）"
+        }
+      },
+      "external-toolchain": {
+        "title": {
+          "en": "Rendering needs Python, WeasyPrint and poppler",
+          "zh": "真正出 PDF 需 Python＋WeasyPrint＋poppler"
+        }
+      }
+    },
+    "sortKeys": {
+      "popularity": {
+        "title": {
+          "en": "Popularity",
+          "zh": "热度"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-skill-bluebook",
+      "title": {
+        "en": "Antao Bluebook - printable review-book skill",
+        "zh": "安韬蓝宝书 · 复习册生成技能"
+      },
+      "description": {
+        "en": "Adds one Agent Skill, antao-bluebook (安韬蓝宝书 v4.3). Give it a school stage, grade, textbook edition and subject and it plans then types two printable A4 booklets: a subject-knowledge book and a question-type method book, double-sided by default. The package carries the full v4.3 payload: SKILL.md spec, 20 references, 16 Python layout scripts, 7 subject data packs, 6 worked examples and 13 finished sample books as PDF (~24 MB). The plugin itself only reads SKILL.md from inside the package: no network, no writes outside the package.",
+        "zh": "注册一个智能体技能 antao-bluebook（安韬蓝宝书 v4.3）。给学段/年级、教材版本和科目，它按「章系统骨架 → 知识点/内核题型 → 小类模型卡」排两本可打印 A4 册子：系统知识册＋题型方法册，默认双面排版。随包含 v4.3 全量：SKILL.md 规范、20 份 references、16 个 Python 排版脚本、7 个学科 data 包、6 份 examples 与 13 份成品样例 PDF（约 24 MB）。插件运行期只读包内 SKILL.md：不联网、不写包外文件。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBbnRhbyBCbHVlYm9vayByZXZpZXctYm9vayBza2lsbCI+CiAgPHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iMjI0IiBoZWlnaHQ9IjIyNCIgcng9IjQ4IiBmaWxsPSIjZWFmM2ZmIi8+CiAgPHBhdGggZD0iTTUyIDY2aDcyYTEyIDEyIDAgMCAxIDEyIDEydjEyNmExMCAxMCAwIDAgMC0xMC0xMEg1MnoiIGZpbGw9IiMxZDVmZDEiLz4KICA8cGF0aCBkPSJNMjA0IDY2aC03MmExMiAxMiAwIDAgMC0xMiAxMnYxMjZhMTAgMTAgMCAwIDEgMTAtMTBoNzR6IiBmaWxsPSIjMmY3Y2UwIi8+CiAgPHJlY3QgeD0iMTEyIiB5PSI1OCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjE1MiIgcng9IjgiIGZpbGw9IiM3ZWIyZjIiIG9wYWNpdHk9IjAuNiIvPgogIDxyZWN0IHg9IjY2IiB5PSI4OCIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjkiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjkyIi8+CiAgPHJlY3QgeD0iNjYiIHk9IjEwOCIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjkiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjciLz4KICA8cmVjdCB4PSI2NiIgeT0iMTI4IiB3aWR0aD0iMzIiIGhlaWdodD0iOSIgcng9IjQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNyIvPgogIDxyZWN0IHg9IjE0NCIgeT0iODgiIHdpZHRoPSI0NiIgaGVpZ2h0PSI5IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC45MiIvPgogIDxyZWN0IHg9IjE0NCIgeT0iMTA4IiB3aWR0aD0iNDYiIGhlaWdodD0iOSIgcng9IjQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNyIvPgogIDxyZWN0IHg9IjE0NCIgeT0iMTI4IiB3aWR0aD0iMzIiIGhlaWdodD0iOSIgcng9IjQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNyIvPgogIDxyZWN0IHg9IjEyMCIgeT0iNzYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMSIgcng9IjUiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSIxMjAiIHk9Ijk3IiB3aWR0aD0iMTYiIGhlaWdodD0iMTEiIHJ4PSI1IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjgyIi8+CiAgPHJlY3QgeD0iMTIwIiB5PSIxMTgiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMSIgcng9IjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNjQiLz4KICA8cmVjdCB4PSI4NiIgeT0iMTYwIiB3aWR0aD0iODQiIGhlaWdodD0iMjYiIHJ4PSI5IiBmaWxsPSIjMWQ1ZmQxIiBvcGFjaXR5PSIwLjkiLz4KICA8cmVjdCB4PSI5OCIgeT0iMTcwIiB3aWR0aD0iNjAiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOSIvPgo8L3N2Zz4K",
+      "author": "mozunking",
+      "homepage": "https://github.com/mozunking/dsh-skill-bluebook",
+      "repository": {
+        "url": "https://github.com/mozunking/dsh-skill-bluebook"
+      },
+      "metadata": {
+        "category": "agent-skills",
+        "keywords": [
+          "dsh",
+          "dsh-bundle",
+          "dsh-plugin",
+          "agent-skill",
+          "education",
+          "review-book",
+          "print",
+          "chinese"
+        ],
+        "labels": [
+          "no-network",
+          "offline-first",
+          "print-samples",
+          "real-names-in-samples",
+          "external-toolchain"
+        ],
+        "sortKeys": {
+          "popularity": 100
+        }
+      },
+      "versions": [
+        {
+          "version": "4.3.0",
+          "publishTimestamp": 1797414118,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mozunking/dsh-skill-bluebook",
+            "commit": "4ed98b3c0d1e5557dd9a482028577b1bd7d5c4d9"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
